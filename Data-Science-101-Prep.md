@@ -25,7 +25,7 @@ We, DareData, are playing the role of facilitators much more than teachers for t
 
 ### You and DataQuest
 
-However, since learning by yourself can be difficult because of the solitude as well as the lack of deadlines, we are here to provide solutions to both of these for you. This means that DataQuest is where the vast majority of your learning should take place while we provide some deadlines and the basis for a community of people that are going through the exactly same struggle as you. There are 11 of you going through this together, help each other out!
+DataQuest is where the vast majority of your learning should take place while we provide some deadlines. There are 11 of you going through this together, help each other out!
 
 ### Deadlines and time management
 
