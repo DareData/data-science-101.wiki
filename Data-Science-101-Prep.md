@@ -29,7 +29,7 @@ DataQuest is where the vast majority of your learning should take place while we
 
 ### Deadlines and time management
 
-DataQuest is organized into courses. Each of these courses is a self-contained unit that takes about 1.5 hours to complete. We have pre-selected 19 of them and for each of them assigned a week in which they should be done. Since the schedule is tight, you should do everything that you can in order to meet these deadlines but if you cannot, that is okay! These deadlines are suggestions to help you keep on track. If you fall a bit behind for whatever reason, do everything you can to get back on track! The ultimate measure of success is whether or not you can pass the exam to get into the Starters Academy.
+DataQuest is organized into courses. Each of these courses is a self-contained unit that takes about 1.5 hours to complete. We have pre-selected 19 of them and for each of them assigned a week in which they should be done. Since the schedule is tight, you should do everything that you can in order to meet these deadlines but if you cannot, that is okay! These deadlines are suggestions to help you keep on track. If you fall a bit behind for whatever reason, do everything you can to get back on track!
 
 ## Requirements:
 - A laptop, internet connection, and a web browser
