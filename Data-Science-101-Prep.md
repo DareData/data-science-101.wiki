@@ -2,8 +2,6 @@
 
 The Prep course aims to equip you with the required knowledge for the Data Science 101 course. It is not required so if you are already comfortable with python and git, then don't worry about completing this!
 
-## Solution:
-
 **What**: A self-directed course covering useful materials for the Course (e.g. Python, numpy, Git, etc.). Everything is 100% online and remote.
 
 **Scope**: Python Programming, Python Engineering, numpy, the *nix command line, Git Basics, Jupyter
